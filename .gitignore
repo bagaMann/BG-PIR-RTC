@@ -1,0 +1,5 @@
+/.build/
+/bin/
+__pycache__/
+*.pyc
+node_modules/
